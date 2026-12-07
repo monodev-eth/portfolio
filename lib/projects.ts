@@ -37,13 +37,9 @@ const PROJECT_ORDER = [
   "stockrip",
   "sigintzero",
   "vibatchium",
-  "shuriken",
   "flow",
-  "tonsoffriends",
   "aetos",
-  "yieldly",
   "bespoke",
-  "mantra",
 ] as const;
 
 const PROJECTS_BY_HISTORY: Project[] = [
@@ -97,7 +93,7 @@ const PROJECTS_BY_HISTORY: Project[] = [
   },
   {
     id: "imf",
-    result: "Front end for a credit desk that peaked near $260M TVL, followed by its V4 launchpad.",
+    result: "Front end for a credit desk that grew past $230M in deposits and collateral, followed by its V4 launchpad.",
     preview: "/previews/imf.webp",
     logo: "/logos/imf.png",
     title: "IMF",
@@ -105,18 +101,18 @@ const PROJECTS_BY_HISTORY: Project[] = [
     period: "2025 – now",
     role: "TrueOrigin Labs · front-end build",
     tagline:
-      "The International Meme Fund: a memecoin-native bank on Ethereum. Borrow real stablecoins against your bags, and launch a coin that ships with its own ENS name and gas on the house.",
+      "An on-chain credit desk on Ethereum. Borrow stablecoins against volatile tokens through isolated Morpho vaults, and launch a coin that ships with its own ENS name and the gas paid.",
     summary:
-      "The International Meme Fund, a memecoin launchpad and credit desk on Ethereum and Robinhood Chain (TrueOrigin Labs). Borrow USDS against memecoins via isolated Morpho vaults; the V4 launchpad bonds coins on a fair fixed-supply curve, shipping with a free ENS subname and gas covered. Peaked near $260M TVL and the largest single holder of USDS.",
+      "IMF (International Meme Fund), an on-chain credit desk and token launchpad on Ethereum and Robinhood Chain (TrueOrigin Labs). Borrow USDS against long-tail tokens via isolated Morpho vaults; the V4 launchpad bonds coins on a fair fixed-supply curve, shipping with a free ENS subname and gas covered. Grew past $230M in deposits and collateral, and became the largest single holder of USDS.",
     stack: ["Next.js", "TypeScript", "Ethereum", "ENS", "Morpho"],
     poster: ["#0c3a1e", "#0a0e1e"],
     video: "/clips/imf.mp4",
     problem:
-      "Memecoins get treated as toys: you can't borrow against them, and launching one means fighting snipers, rug fears, and a nameless 0x address. The upside is real; the plumbing to actually bank it isn't.",
+      "Long-tail tokens hold real value but have no credit market: you can't borrow against them, and launching one means fighting snipers and shipping under a nameless 0x address.",
     process:
-      "Built the front-end for IMF on Ethereum across both sides of the protocol. The credit desk lets you deposit a memecoin (or BTC/ETH), borrow USDS from isolated Morpho vaults, and earn $IMF rewards. V4 is a launchpad where every coin bonds on a fair fixed-supply curve and graduates into permanently locked liquidity, shipping with a free ENS subname and gas covered by the protocol. All over a wallet-native front end.",
+      "Built the front-end for IMF on Ethereum across both sides of the protocol. The credit desk lets you deposit a long-tail token (or BTC/ETH), borrow USDS from isolated Morpho vaults, and earn $IMF rewards. V4 is a launchpad where every coin bonds on a fair fixed-supply curve and graduates into permanently locked liquidity, shipping with a free ENS subname and gas covered by the protocol. All over a wallet-native front end.",
     outcome:
-      "IMF became the fastest-growing Morpho vault: a nine-figure book that peaked near $260M TVL and the largest single holder of USDS. Then it shipped V4 to make launching a coin as easy as claiming a name. Now moving onto Robinhood Chain.",
+      "IMF became the fastest-growing Morpho vault: its book grew past $230M in deposits and collateral, and it was the largest single holder of USDS. Then it shipped V4 to make launching a coin as easy as claiming a name. Now moving onto Robinhood Chain.",
     links: { live: "https://imf.bz", app: "https://app.imf.bz", study: "https://docs.imf.bz" },
   },
   {
@@ -190,100 +186,6 @@ const PROJECTS_BY_HISTORY: Project[] = [
     outcome:
       "Twenty minor releases on PyPI and listed in the MCP registry. It runs under the multi-account posting engine in the Lab, and it filmed the StockRip wallet demo on a machine with no screen.",
     links: { code: "https://github.com/trueoriginlabs/vibatchium", live: "https://pypi.org/project/vibatchium/", study: `${SITE_URL}/blog/browser-for-agents` },
-  },
-  {
-    id: "yieldly",
-    result: "Led front end and product from zero to mainnet for Algorand's first DeFi suite.",
-    preview: "/previews/yieldly.webp",
-    logo: "/logos/yieldly.png",
-    title: "Yieldly",
-    year: "2021",
-    period: "2020 – 2022",
-    role: "Tech co-founder · lead frontend",
-    tagline: "The first DeFi suite on Algorand: staking pools and no-loss prize games.",
-    summary:
-      "The first DeFi suite on Algorand (tech co-founder, lead frontend). Staking pools and no-loss prize games.",
-    stack: ["React", "TypeScript", "Algorand", "TEAL"],
-    poster: ["#0e2f2a", "#0a0e1e"],
-    video: "/clips/yieldly.mp4",
-    portrait: true,
-    problem:
-      "Algorand had speed and finality but nothing to do with your ALGO: no staking products, no yield, no DeFi.",
-    process:
-      "Led front-end and product as tech co-founder: wallet flows, staking pools, and prize games, from zero to mainnet launch.",
-    outcome: "Shipped the chain's first DeFi suite and ran it through the 2021 cycle.",
-    links: {},
-  },
-  {
-    id: "tonsoffriends",
-    result: "Built a Telegram mini-app bringing communities, games and DeFi together across TON and EVM chains.",
-    preview: "/previews/tonsoffriends.webp",
-    logo: "/logos/tonsoffriends.png",
-    title: "TonsOfFriends",
-    year: "2024",
-    period: "2024 – 2025",
-    role: "TrueOrigin Labs · product & front-end",
-    tagline:
-      "A social DeFi ecosystem on Telegram: discover communities, play to earn $FREN, and trade, all in one TON mini-app.",
-    summary:
-      "A social DeFi ecosystem on Telegram (TrueOrigin Labs): discover communities, play to earn $FREN, and trade in one TON mini-app, bridged across TON, Ethereum, and Base.",
-    stack: ["Next.js", "TypeScript", "TON", "Telegram", "EVM"],
-    poster: ["#0a3050", "#0a0e1e"],
-    video: "/clips/tonsoffriends.mp4",
-    portrait: true,
-    problem:
-      "Crypto's newcomers are overwhelmed and alone. Communities are scattered across Telegram, X, and Discord, low-quality projects erode trust, and TON lacks the integrations EVM chains take for granted, so there's no friendly, unified way in.",
-    process:
-      "Built a Telegram-native ecosystem around the $FREN token: a mini-app (@toftechbot) to search, join, and grow communities, a squad-based tapper game, and a DeFi suite (non-custodial Vaults, tradable group shares, a democratic meme-token launchpad, a swap aggregator, and Flow-powered chain analytics), all bridged across TON, Ethereum, and Base.",
-    outcome:
-      "One mini-app where friends discover communities, play to earn, and trade without leaving Telegram. It lowers the barrier to Web3 for newcomers while giving builders funding, tools, and a built-in audience.",
-    links: { live: "https://tonfriends.tech", study: "https://docs.tonfriends.tech" },
-  },
-  {
-    id: "mantra",
-    result: "Shipped full-stack staking and governance features as part of TrueOrigin's embedded team.",
-    preview: "/previews/mantra.webp",
-    logo: "/logos/mantra.png",
-    title: "MantraDAO",
-    year: "2020",
-    period: "2020 – 2021",
-    role: "TrueOrigin Labs · full stack, external team",
-    tagline: "DeFi staking and governance. Product engineering from an embedded external team.",
-    summary:
-      "DeFi staking and governance. Full-stack product engineering in the TrueOrigin external team.",
-    stack: ["React", "TypeScript", "Solidity"],
-    poster: ["#2a164a", "#0a0e1e"],
-    video: "/clips/mantra.mp4",
-    problem:
-      "MantraDAO needed product shipped across staking and governance without slowing the core roadmap.",
-    process:
-      "Full stack in the TrueOrigin external team inside the org, shipping product surfaces over the staking and governance contracts.",
-    outcome: "Features landed release after release next to the core team's roadmap.",
-    links: {},
-  },
-  {
-    id: "shuriken",
-    result: "Built the Rust simulation engine that checks honeypots and price impact before capital reaches the chain.",
-    preview: "/previews/shuriken.webp",
-    logo: "/logos/shuriken.png",
-    title: "Shuriken",
-    year: "2025",
-    period: "2024 – 2025",
-    role: "TrueOrigin Labs · core development",
-    tagline:
-      "The Rust EVM simulation engine behind Shuriken: simulate a token's buy and sell against live chain state to catch honeypots and price impact before you snipe.",
-    summary:
-      "Rust EVM simulation engine (core dev). Replays chain state to simulate a token's buy and sell before you snipe, flagging honeypots and price impact. Runs across L1 and L2.",
-    stack: ["Rust", "EVM", "Ethereum", "ERC-20", "Simulation"],
-    poster: ["#11204a", "#0a0e1e"],
-    video: "/clips/shuriken.mp4",
-    problem:
-      "Sniping a token launch is a blind bet: from the outside you can't tell if trading is even enabled, whether it's a honeypot you can never sell, or what the tax and price impact will be. Getting it wrong on-chain costs real money, instantly.",
-    process:
-      "On the core dev team, built the Rust EVM simulation-and-analysis engine: it replays contract state at a target block (with preceding transactions and state overrides) to simulate a token's buy and sell from the sniper's perspective, flagging honeypots and trade-enablement and computing the real buy/sell delta before any transaction is sent. Runs across L1 and L2.",
-    outcome:
-      "A simulation API that turns a blind snipe into a checked one: honeypots and untradeable tokens filtered, trades sized on real numbers, all before capital ever touches the chain.",
-    links: { live: "https://shuriken.trade" },
   },
   {
     id: "bespoke",

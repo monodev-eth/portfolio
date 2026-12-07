@@ -67,7 +67,7 @@ export function GET() {
   /* A curated subset for the one-pager; the full list stays on /showcase, linked under
    * the list. Resolved by lookup rather than filter so a renamed id fails the
    * build instead of silently shortening the resume. */
-  const RESUME_PROJECT_IDS = ["imf", "stockrip", "sigintzero", "vibatchium", "shuriken", "flow", "aetos", "yieldly"];
+  const RESUME_PROJECT_IDS = ["imf", "stockrip", "sigintzero", "vibatchium", "flow", "aetos"];
   const selected = RESUME_PROJECT_IDS.map((id) => {
     const project = PROJECTS.find((p) => p.id === id);
     if (!project) throw new Error(`resume: RESUME_PROJECT_IDS names unknown project "${id}"`);
@@ -199,7 +199,7 @@ footer a{border-bottom-color:transparent}
 
   <nav class="resume-actions" aria-label="Résumé actions"><a class="download" href="/dima-resume.pdf" download>Download PDF</a><a class="download" href="/">← Home</a></nav>
 
-  <p class="summary">${esc(PROFILE.summary)} ${PROJECTS.length} products across DeFi, security, trading infrastructure, and agent tooling, from the first DeFi suite on Algorand to a nine-figure on-chain credit desk.</p>
+  <p class="summary">${esc(PROFILE.summary)} ${PROJECTS.length} products across DeFi, security, trading infrastructure, and agent tooling, including an on-chain credit desk that grew past $230M in deposits and collateral.</p>
 
   <section aria-labelledby="experience">
     <h2 id="experience">Experience</h2>

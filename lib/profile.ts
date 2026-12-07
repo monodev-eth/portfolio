@@ -16,9 +16,9 @@ export const PROFILE = {
   handle: "@monodev-eth",
   role: "Co-founder · SigIntZero",
   roleLong: "Co-founder at SigIntZero and TrueOrigin Labs",
-  summary: "Product engineer and founder, working from consumer front ends through to the AI agents that build them. Has shipped DeFi lending, staking and venture platforms, copytrading and trade-simulation tools, a tokenized-stock card app, open-source browser infrastructure for agents, and a security blog that researches and publishes itself.",
+  summary: "Product engineer and founder, working from consumer apps through to autonomous AI agents. Has built DeFi lending and staking platforms, copytrading front ends, tokenized-stock trading cards, and browser infrastructure for AI agents.",
   /** The hard numbers behind the summary, shown under it on the landing page. Source: lib/projects.ts. */
-  proof: "Shipped the front ends for IMF, a credit desk that peaked near $260M TVL, and StockRip, whose on-chain stock-card protocol has handled 77.9K draws and 1,764 ETH of volume.",
+  proof: "Shipped the front ends for IMF, a credit desk that grew past $230M in deposits and collateral, and StockRip, whose on-chain stock-card protocol has handled 77.9K draws and 1,764 ETH of volume.",
   location: "Sydney, Australia",
   focus: [
     "Web3 security",
@@ -68,7 +68,7 @@ export const EXPERIENCE: Role[] = [
     role: "Co-Founder / Software Engineer",
     organization: "TrueOrigin Labs",
     period: "2020 – now",
-    summary: "Venture studio behind IMF, Flow, Aetos, and more. Product and systems work across crypto, fintech, and applied AI.",
+    summary: "Venture studio behind IMF, Flow, Aetos, and more, plus external engineering teams placed inside client protocols. Product and systems work across fintech, trading, and applied AI.",
   },
   {
     role: "Front-End, Design, Integration & QA",
@@ -81,12 +81,6 @@ export const EXPERIENCE: Role[] = [
     organization: "Yieldly",
     period: "2020 – 2022",
     summary: "The first DeFi suite on Algorand. Led front-end and product engineering through launch.",
-  },
-  {
-    role: "Full Stack Engineer",
-    organization: "MantraDAO",
-    period: "2020 – 2021",
-    summary: "Web3 product engineering in the TrueOrigin external team.",
   },
   {
     role: "Co-Founder",
