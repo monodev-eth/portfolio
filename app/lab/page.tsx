@@ -33,7 +33,7 @@ export default function Lab() {
     name: `${PROFILE.displayName} — lab`,
     description: DESCRIPTION,
     url: `${SITE_URL}/lab`,
-    author: { "@type": "Person", name: PROFILE.displayName, alternateName: PROFILE.name, url: SITE_URL },
+    author: { "@type": "Person", name: PROFILE.fullName, alternateName: PROFILE.name, url: SITE_URL },
     mainEntity: {
       "@type": "ItemList",
       itemListElement: PIPELINES.map((pipeline, index) => ({

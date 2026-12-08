@@ -30,7 +30,7 @@ export default function BlogIndex() {
     name: `${PROFILE.displayName} — writing`,
     description: DESCRIPTION,
     url: `${SITE_URL}/blog`,
-    author: { "@type": "Person", name: PROFILE.displayName, alternateName: PROFILE.name, url: SITE_URL },
+    author: { "@type": "Person", name: PROFILE.fullName, alternateName: PROFILE.name, url: SITE_URL },
     blogPost: posts.map((post) => ({
       "@type": "BlogPosting",
       headline: post.title,

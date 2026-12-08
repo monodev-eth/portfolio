@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.summary,
       type: "article",
       publishedTime: post.date,
-      authors: [PROFILE.displayName],
+      authors: [PROFILE.fullName],
       tags: post.tags,
       url: `${SITE_URL}/blog/${post.slug}`,
       ...(cover ? { images: [{ url: cover, alt: post.coverAlt ?? post.title }] } : {}),
@@ -62,7 +62,7 @@ export default async function BlogPost({ params }: Props) {
     isPartOf: { "@type": "Blog", name: `${PROFILE.displayName} — writing`, url: `${SITE_URL}/blog` },
     author: {
       "@type": "Person",
-      name: PROFILE.displayName,
+      name: PROFILE.fullName,
       alternateName: PROFILE.name,
       url: SITE_URL,
       email: PROFILE.email,

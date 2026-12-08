@@ -26,7 +26,7 @@ export function GET() {
         }}
       >
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 120, lineHeight: 1.05 }}>{PROFILE.displayName}</div>
+          <div style={{ fontSize: 120, lineHeight: 1.05 }}>{PROFILE.fullName}</div>
           <div style={{ marginTop: 14, fontSize: 44, color: "#b2bce2" }}>{PROFILE.roleLong}</div>
           <div style={{ marginTop: 36, maxWidth: 940, fontSize: 28, lineHeight: 1.5, color: "#929fc4" }}>{PROFILE.proof}</div>
         </div>

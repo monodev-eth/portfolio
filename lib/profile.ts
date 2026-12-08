@@ -11,8 +11,8 @@ export const PROFILE = {
   name: "monodev-eth",
   /** What people actually call him. Leads every human-facing surface. */
   displayName: "Dima",
-  /** Formal name, kept for entity resolution (LinkedIn, JSON-LD alternateName). */
-  fullName: "Dmitry S",
+  /** Formal name. Leads the page titles, the landing heading and the OG card, matching LinkedIn. */
+  fullName: "Dmitry Serdyuk",
   handle: "@monodev-eth",
   role: "Co-founder · SigIntZero",
   roleLong: "Co-founder at SigIntZero and TrueOrigin Labs",
@@ -42,7 +42,7 @@ export const PROFILE = {
     ens: "monodev.eth",
   },
   /** Every name this resolves to, so an agent can collapse them into one entity. */
-  aliases: ["Dima", "Dmitry S", "monodev-eth", "monodev_eth", "monodev.eth"],
+  aliases: ["Dima", "Dmitry Serdyuk", "monodev-eth", "monodev_eth", "monodev.eth"],
   /** Bump when the identity surfaces are reviewed; stamped onto the generated files. */
   lastReviewed: "2026-10-12",
 } as const;

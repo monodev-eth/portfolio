@@ -15,17 +15,17 @@ const hanken = Hanken_Grotesk({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: `${PROFILE.displayName} / ${PROFILE.name}`,
+  title: `${PROFILE.fullName} / ${PROFILE.name}`,
   description: PROFILE.summary,
   openGraph: {
-    title: `${PROFILE.displayName} / ${PROFILE.name}`,
+    title: `${PROFILE.fullName} / ${PROFILE.name}`,
     description: PROFILE.summary,
     type: "website",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: `${PROFILE.displayName}, ${PROFILE.roleLong}` }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: `${PROFILE.fullName}, ${PROFILE.roleLong}` }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PROFILE.displayName} / ${PROFILE.name}`,
+    title: `${PROFILE.fullName} / ${PROFILE.name}`,
     description: PROFILE.summary,
     images: ["/og.png"],
   },

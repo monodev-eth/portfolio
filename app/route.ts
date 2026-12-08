@@ -24,8 +24,8 @@ export function GET() {
     name: `${PROFILE.name} agent index`,
     about: {
       "@type": "Person",
-      name: PROFILE.displayName,
-      alternateName: PROFILE.aliases.filter((alias) => alias !== PROFILE.displayName),
+      name: PROFILE.fullName,
+      alternateName: PROFILE.aliases.filter((alias) => alias !== PROFILE.fullName),
       image: PROFILE.avatar,
       jobTitle: PROFILE.role,
       description: PROFILE.summary,
@@ -109,16 +109,16 @@ export function GET() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>${esc(PROFILE.displayName)} / ${esc(PROFILE.name)}</title>
+<title>${esc(PROFILE.fullName)} / ${esc(PROFILE.name)}</title>
 <meta name="description" content="${esc(PROFILE.summary)}">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="${esc(PROFILE.displayName)} / ${esc(PROFILE.name)}">
+<meta property="og:title" content="${esc(PROFILE.fullName)} / ${esc(PROFILE.name)}">
 <meta property="og:description" content="${esc(PROFILE.summary)}">
 <meta property="og:image" content="${esc(SITE_URL)}/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(PROFILE.displayName)} / ${esc(PROFILE.name)}">
+<meta name="twitter:title" content="${esc(PROFILE.fullName)} / ${esc(PROFILE.name)}">
 <meta name="twitter:description" content="${esc(PROFILE.summary)}">
 <meta name="twitter:image" content="${esc(SITE_URL)}/og.png">
 <link rel="me" href="${esc(PROFILE.github)}">
@@ -201,9 +201,9 @@ footer a+a:before{content:"/";margin-right:10px;color:var(--dim);opacity:.45;tex
 <body>
 <div class="wrap h-card">
   <header>
-    <a class="id u-url" href="/" aria-label="${esc(PROFILE.displayName)}, home">
+    <a class="id u-url" href="/" aria-label="${esc(PROFILE.fullName)}, home">
       <img class="avatar u-photo" src="${esc(PROFILE.avatar)}" alt="" width="64" height="64">
-      <span><span class="name p-name">${esc(PROFILE.displayName)}</span><span class="handle p-nickname">${esc(PROFILE.handle)}</span></span>
+      <span><span class="name p-name">${esc(PROFILE.fullName)}</span><span class="handle p-nickname">${esc(PROFILE.handle)}</span></span>
     </a>
     <div class="headnav">
       <a class="showcase-cta" href="/showcase" aria-label="Open showcase">
@@ -217,7 +217,7 @@ footer a+a:before{content:"/";margin-right:10px;color:var(--dim);opacity:.45;tex
 
   <main>
     <section class="hero" aria-label="Profile summary">
-      <h1>${esc(PROFILE.displayName)}<span>${esc(PROFILE.roleLong)}</span></h1>
+      <h1>${esc(PROFILE.fullName)}<span>${esc(PROFILE.roleLong)}</span></h1>
       <p class="summary p-note">${esc(PROFILE.summary)}</p>
       <p class="proof">${esc(PROFILE.proof)}</p>
       <p class="focusline">${focus}</p>
