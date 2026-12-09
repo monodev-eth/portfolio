@@ -5,7 +5,7 @@ import { PROFILE } from "@/lib/profile";
 import { SITE_URL } from "@/lib/site";
 
 const DESCRIPTION =
-  "Automation that runs without me: a security blog that writes and publishes itself, an agent-driven trading-card art pipeline, a multi-account posting engine, and the dashboard that watches all of it.";
+  "Automation that runs without me: a security blog that writes and publishes itself, an agent-driven trading-card art pipeline, and the dashboard that watches all of it.";
 
 export const metadata: Metadata = {
   title: `Lab / ${PROFILE.name}`,
@@ -55,7 +55,7 @@ export default function Lab() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <h1>Lab</h1>
       <p className="labintro">
-        Five systems that keep running when I am asleep or on a plane.
+        Four systems that keep running when I am asleep or on a plane.
         Explore what they produce, then open the details to see how they work.
       </p>
       <nav className="labjump" aria-label="Jump to a system">

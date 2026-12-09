@@ -149,34 +149,6 @@ export const PIPELINES: Pipeline[] = [
     artifactShape: "card",
   },
   {
-    id: "persona-engine",
-    shortTitle: "Posting engine",
-    title: "Multi-account posting engine",
-    tagline:
-      "A registry of accounts, a voice contract for each, and a scheduler built so that two of them never speak in the same moment or out of the same burst of traffic.",
-    cadence: "systemd timers, randomized smear",
-    runtime: ["Python", "claude -p", "SQLite", "systemd", "vibatchium"],
-    stages: [
-      { name: "registry", detail: "one row per account: session, database, persona" },
-      { name: "read", detail: "scrape that account's own timeline for this tick" },
-      { name: "decide", detail: "the model returns original, reply, or skip" },
-      { name: "cap", detail: "edge-vocabulary quota, cadence and halt thresholds" },
-      { name: "lock", detail: "a session lock so parallel ticks cannot collide" },
-      { name: "post", detail: "dry run to JSONL first, live only after the gate" },
-      { name: "watch", detail: "an operator delete trips a halt, engagement is recorded" },
-    ],
-    why:
-      "One account is a script you write in an afternoon. Several accounts, each with a voice you would recognise blind, is a scheduling and isolation problem, and every failure worth learning from lives in the isolation.",
-    mechanic:
-      "There is no API key anywhere in it. The composing model is Claude Code itself, reading the persona file and the fetched timeline each tick and returning one decision, which means the voice lives in a markdown contract rather than in a prompt buried in Python. The scheduler is the part I would actually show another engineer. Ticks fire from randomized timers rather than a fixed cron minute, and the per-account refresh jobs were split onto disjoint windows after I noticed a single address fetching two accounts inside one ninety second burst. It is worth being precise about what that buys, because I oversold it the first time I described it. Splitting in time does not remove the fact that one address reaches both. What it removes is the tight co-occurrence, which is the strongest and most machine-obvious form of the signal. It is a reduction, not a fix, and it is written into the script header that way so the next person does not inherit my nicer version.",
-    shipped: [
-      "38 test files, and a dry-run gate every account has to clear before it posts live",
-      "The same timeline scrapes feed a read-only opportunity radar",
-    ],
-    note:
-      "Nothing from this one is on the page. The accounts are not mine to put next to my own name, and a screenshot would be the whole point of the isolation undone for a thumbnail.",
-  },
-  {
     id: "fleet",
     shortTitle: "Fleet Terminal",
     title: "Fleet Terminal",
@@ -193,7 +165,7 @@ export const PIPELINES: Pipeline[] = [
     why:
       "Forty scheduled jobs on one machine is well past the point where you can hold the schedule in your head. And the question that actually matters is never what is running. It is what quietly stopped four days ago.",
     mechanic:
-      "The collector is strictly read-only. It shells out to crontab -l, systemctl --user show, ps and file reads, and there is no code path in it that edits a crontab or touches a running job, which is the only reason I am willing to point it at a fleet that includes live bots. It runs on a user-bus timer rather than cron, because the collector itself calls systemctl --user, and a cron job would have to do the XDG_RUNTIME_DIR dance just to reach the user bus.",
+      "The collector is strictly read-only. It shells out to crontab -l, systemctl --user show, ps and file reads, and there is no code path in it that edits a crontab or touches a running job, which is the only reason I am willing to point it at a fleet of live jobs. It runs on a user-bus timer rather than cron, because the collector itself calls systemctl --user, and a cron job would have to do the XDG_RUNTIME_DIR dance just to reach the user bus.",
     shipped: [
       "40 units tracked across cron ticks, systemd timers and always-on daemons",
       "Read-only by construction, never deployed anywhere",

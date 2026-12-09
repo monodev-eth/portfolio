@@ -52,7 +52,7 @@ export function GET() {
 These are all the same person. The separator differs per platform; the identity does not.
 
 - GitHub: ${PROFILE.handles.github}
-- X: ${PROFILE.handles.x} (previously monochrome_dev)
+- X: ${PROFILE.handles.x}
 - Telegram: ${PROFILE.handles.telegram}
 - ENS: ${PROFILE.handles.ens}
 - Known aliases: ${IDENTITY.aliases.join(", ")}

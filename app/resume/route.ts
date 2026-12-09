@@ -199,7 +199,7 @@ footer a{border-bottom-color:transparent}
 
   <nav class="resume-actions" aria-label="Résumé actions"><a class="download" href="/dima-resume.pdf" download>Download PDF</a><a class="download" href="/">← Home</a></nav>
 
-  <p class="summary">${esc(PROFILE.summary)} ${PROJECTS.length} products across DeFi, security, trading infrastructure, and agent tooling, including an on-chain credit desk that grew past $230M in deposits and collateral.</p>
+  <p class="summary">${esc(PROFILE.summary)} ${esc(PROFILE.proof)}</p>
 
   <section aria-labelledby="experience">
     <h2 id="experience">Experience</h2>
