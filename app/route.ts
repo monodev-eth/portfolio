@@ -145,7 +145,7 @@ a:focus-visible{outline:1px solid var(--cyan);outline-offset:4px}
 header{display:flex;align-items:center;justify-content:space-between;gap:28px;padding-bottom:18px;overflow:visible}
 .id{display:inline-flex;align-items:center;gap:12px;color:var(--fg);text-decoration:none}
 .avatar{width:48px;height:48px;border:1px solid var(--line-strong);border-radius:3px;box-shadow:0 0 22px rgba(117,215,232,.14)}
-.name,.handle{display:block}.name{font-size:15px;font-weight:500;color:var(--fg)}.handle{margin-top:1px;color:var(--dim);font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.name{display:block}.name{font-size:15px;font-weight:500;color:var(--fg)}
 main{padding:48px 0 0}
 .hero{max-width:none}
 h1{margin:0;color:#fbfcff;font-size:clamp(44px,7.4vw,72px);font-weight:400;line-height:1.08;letter-spacing:0}
@@ -188,7 +188,7 @@ footer a+a:before{content:"/";margin-right:10px;color:var(--dim);opacity:.45;tex
 .allposts{margin:14px 0 0;font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .allposts a{color:var(--dim);text-decoration:none}
 .allposts a:hover,.allposts a:focus-visible{color:var(--cyan)}
-@media (max-width:760px){.wrap{width:min(100% - 32px,780px);padding-top:64px}header{gap:12px}.headnav{gap:7px}.chips{gap:7px}.chip{height:40px;padding:0 6px;gap:5px;font-size:9px;letter-spacing:.04em}.chip img{width:13px;height:13px}.id{gap:9px}.avatar{width:44px;height:44px}.name{font-size:14px}.handle{font-size:11px}footer{justify-content:flex-end}main{padding-top:34px}.showcase-cta{min-width:166px;height:52px;padding:0 8px 0 14px;gap:10px}.showcase-label{font-size:10px;letter-spacing:.14em}.play-mark{width:34px;height:34px;border-radius:7px}.play-triangle{border-top-width:6px;border-bottom-width:6px;border-left-width:10px}.showcase-orbs{inset:-64px -70px -96px -82px;width:calc(100% + 152px);height:calc(100% + 160px)}.projects{margin-top:30px}.projects li{grid-template-columns:1fr;gap:5px}footer{margin-top:30px}}
+@media (max-width:760px){.wrap{width:min(100% - 32px,780px);padding-top:64px}header{gap:12px}.headnav{gap:7px}.chips{gap:7px}.chip{height:40px;padding:0 6px;gap:5px;font-size:9px;letter-spacing:.04em}.chip img{width:13px;height:13px}.id{gap:9px}.avatar{width:44px;height:44px}.name{font-size:14px}footer{justify-content:flex-end}main{padding-top:34px}.showcase-cta{min-width:166px;height:52px;padding:0 8px 0 14px;gap:10px}.showcase-label{font-size:10px;letter-spacing:.14em}.play-mark{width:34px;height:34px;border-radius:7px}.play-triangle{border-top-width:6px;border-bottom-width:6px;border-left-width:10px}.showcase-orbs{inset:-64px -70px -96px -82px;width:calc(100% + 152px);height:calc(100% + 160px)}.projects{margin-top:30px}.projects li{grid-template-columns:1fr;gap:5px}footer{margin-top:30px}}
 @media (prefers-reduced-motion:reduce){a{transition:none}}
 </style>
 </head>
@@ -197,7 +197,7 @@ footer a+a:before{content:"/";margin-right:10px;color:var(--dim);opacity:.45;tex
   <header>
     <a class="id u-url" href="/" aria-label="${esc(PROFILE.fullName)}, home">
       <img class="avatar u-photo" src="${esc(PROFILE.avatar)}" alt="" width="64" height="64">
-      <span><span class="name p-name">${esc(PROFILE.fullName)}</span><span class="handle p-nickname">${esc(PROFILE.handle)}</span></span>
+      <span><span class="name p-name">${esc(PROFILE.fullName)}</span></span>
     </a>
     <div class="headnav">
       <a class="showcase-cta" href="/showcase" aria-label="Open showcase">
@@ -217,7 +217,7 @@ footer a+a:before{content:"/";margin-right:10px;color:var(--dim);opacity:.45;tex
       <p class="focusline">${focus}</p>
       <p class="after">${esc(PROFILE.lookingFor)}</p>
       <div class="primary-actions">
-        <a href="${esc(PROFILE.telegram)}">Get in touch</a>
+        <a href="mailto:${esc(PROFILE.email)}">Get in touch</a>
         <a href="/resume">Résumé</a>
       </div>
     </section>

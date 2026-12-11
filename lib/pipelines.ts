@@ -86,7 +86,7 @@ export const PIPELINES: Pipeline[] = [
   {
     id: "app-builder",
     shortTitle: "App builder",
-    title: "StockRip build harness",
+    title: "App build harness",
     tagline:
       "A consumer app that moves real money, written by AI agents against a harness that decides when their work is done.",
     cadence: "continuous, a few agent sessions in parallel",
@@ -115,7 +115,7 @@ export const PIPELINES: Pipeline[] = [
   {
     id: "card-art",
     shortTitle: "Card art",
-    title: "StockRip card art",
+    title: "Trading card art",
     tagline:
       "Forty eight trading cards rendered by an agent, from a CSV of names to the shipped cut, one command per stage.",
     cadence: "on demand, one collection at a time",

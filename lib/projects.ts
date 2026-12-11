@@ -96,12 +96,12 @@ const PROJECTS_BY_HISTORY: Project[] = [
     result: "Built the lending app that grew past $230M in deposits and collateral, followed by its V4 launchpad.",
     preview: "/previews/imf.webp",
     logo: "/logos/imf.png",
-    title: "IMF",
+    title: "Lending app and launchpad",
     year: "2026",
     period: "2025 – now",
     role: "TrueOrigin Venture Studio · product engineering",
     tagline:
-      "A lending app on Ethereum. Borrow stablecoins against volatile tokens through isolated Morpho vaults, and launch a coin that ships with its own ENS name and the gas paid.",
+      "On Ethereum: borrow stablecoins against volatile tokens through isolated Morpho vaults, and launch a coin that ships with its own ENS name and the gas paid.",
     summary:
       "IMF, a lending app and token launchpad on Ethereum and Robinhood Chain (TrueOrigin Venture Studio). Borrow USDS against long-tail tokens via isolated Morpho vaults; the V4 launchpad bonds coins on a fair fixed-supply curve, shipping with a free ENS subname and gas covered. Grew past $230M in deposits and collateral, and became the largest single holder of USDS.",
     stack: ["Next.js", "TypeScript", "Ethereum", "ENS", "Morpho"],
@@ -120,12 +120,12 @@ const PROJECTS_BY_HISTORY: Project[] = [
     result: "Built the app for StockRip's on-chain stock-card protocol (77.9K draws), then led an AI-agent build of its consumer app, live on real money within days.",
     preview: "/previews/stockrip.webp",
     logo: "/logos/stockrip.png",
-    title: "StockRip",
+    title: "Stock trading cards",
     year: "2026",
     period: "2025 – now",
     role: "TrueOrigin Venture Studio · product engineering",
     tagline:
-      "Trading cards that hold real shares. Rip a pack on your phone, pull tokenized stocks out of a live on-chain draw, then keep the card or sell it.",
+      "Each card holds real shares. Rip a pack on your phone, pull tokenized stocks out of a live on-chain draw, then keep the card or sell it.",
     summary:
       "A trading-card app for tokenized stocks on Robinhood Chain (TrueOrigin Venture Studio). The consumer app at stockrip.com is a PWA where each card holds real Robinhood stock tokens: rip a pack, keep or sell a card, buy a stock as a new card, or gift a pack by link, with prices in dollars and an embedded wallet. AI agents wrote it from a task graph, with tests written before the code and a reviewer agent that never sees the builder\'s reasoning. Underneath is the StockRip draw protocol, whose original front end now runs at pro.stockrip.com: depositors pair stock tokens with ETH backing, and buyers pay a harmonic-mean price to draw a random position settled by on-chain VRF.",
     stack: ["Next.js", "TypeScript", "viem", "Robinhood Chain", "Privy", "Three.js", "Playwright"],
