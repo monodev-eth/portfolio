@@ -28,11 +28,10 @@ export function GET() {
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 120, lineHeight: 1.05 }}>{PROFILE.fullName}</div>
           <div style={{ marginTop: 14, fontSize: 44, color: "#b2bce2" }}>{PROFILE.roleLong}</div>
-          <div style={{ marginTop: 36, maxWidth: 940, fontSize: 28, lineHeight: 1.5, color: "#929fc4" }}>{PROFILE.proof}</div>
+          <div style={{ marginTop: 36, maxWidth: 940, fontSize: 28, lineHeight: 1.5, color: "#929fc4" }}>{PROFILE.lookingFor}</div>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", fontSize: 26, color: "#76e4f4" }}>
           <span>{SITE_URL.replace(/^https?:\/\//, "")}</span>
-          <span style={{ color: "#929fc4" }}>{PROFILE.ens}</span>
         </div>
       </div>
     ),

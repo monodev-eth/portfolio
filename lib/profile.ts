@@ -16,9 +16,11 @@ export const PROFILE = {
   handle: "@monodev-eth",
   role: "Senior Product Engineer",
   roleLong: "Senior Product Engineer, startups and a venture studio",
-  summary: "Product engineer with a career in startups and a venture studio, taking products from a rough idea to something people rely on. That has ranged from a nurse call system used by hundreds of nurses in aged care to finance apps holding more than $230M of users' money.",
+  summary: "I take products from a rough idea to something people rely on, from a nurse call system used by hundreds of nurses in aged care to a lending app that grew past $230M in deposits and collateral.",
   /** The hard numbers behind the summary, shown under it on the landing page. Source: lib/projects.ts. */
-  proof: "Led tight teams of engineers and QA, and embedded with client teams as their engineering lead. Now ships with AI coding agents inside a harness of his own design: tests first, an AI judge on every screen, and a separate reviewer guarding the checks.",
+  proof: "I've led small teams of engineers and QA, and embedded with client teams as their engineering lead. Now I ship with AI coding agents inside a harness I designed: tests first, a separate reviewer guarding the checks, and an AI judge on every screen that I calibrated before trusting it, failing none of 860 runs on good screens.",
+  /** What he's looking for, said plainly under the summary on the landing page. */
+  lookingFor: "I'm looking for a senior product engineering role at a team building with AI, in Sydney.",
   location: "Sydney, Australia",
   focus: [
     "product engineering",
@@ -62,25 +64,25 @@ export const EXPERIENCE: Role[] = [
     role: "Co-Founder (part-time)",
     organization: "SigIntZero",
     period: "2025 – now",
-    summary: "Co-founded a smart-contract security startup and runs its client and product side: business development from first conversation to a scoped proposal, scoping audits with client teams, and building the product app, the website, and the AI research pipeline behind its 90+ published security write-ups.",
+    summary: "I co-founded a smart-contract security startup and run its client and product side: business development from first conversation to a scoped proposal, scoping audits with client teams, and building the product app, the website, and the AI research pipeline behind its 90+ published security write-ups.",
   },
   {
     role: "Co-Founder & Product Engineer",
     organization: "TrueOrigin Venture Studio",
     period: "2022 – now",
-    summary: "Co-founded a venture studio that builds its own products and embeds with client teams. Took consumer and finance apps from idea to production across the full stack; one, a lending app, grew past $230M in deposits and collateral. Embedded with client teams as their engineering lead, led tight engineering and QA teams, and shipped a consumer app built by AI coding agents inside a harness of his own design.",
+    summary: "I co-founded a venture studio that builds its own products and embeds with client teams. I took consumer and finance apps from idea to production across the full stack; one, a lending app, grew past $230M in deposits and collateral. I embedded with client teams as their engineering lead, led small engineering and QA teams, and shipped a consumer app built by AI coding agents inside a harness I designed.",
   },
   {
     role: "Co-Founder",
     organization: "True Origin Labs",
     period: "2018 – 2022",
-    summary: "Co-founded a supply-chain provenance platform that let brands tag physical products and track them from producer to consumer. Spun out of GreenKeep, the team's second-prize entry at a global hackathon in Sydney, and went on to win grant and angel funding. Built it across the stack: the brand dashboard, the mobile app that scans the tags, and the back end. Also tech co-founder of a consumer finance app (2021-22), leading product engineering, UX and front end through launch.",
+    summary: "I co-founded a supply-chain provenance platform that let brands tag physical products and track them from producer to consumer. It spun out of GreenKeep, our second-prize entry at a global hackathon in Sydney, and went on to win grant and angel funding. I built it across the stack: the brand dashboard, the mobile app that scans the tags, and the back end. I was also tech co-founder of a consumer finance app (2021-22), leading product engineering, UX and front end through launch.",
   },
   {
     role: "Lead Mobile Engineer",
     organization: "Alexys International",
     period: "2018 – 2020",
-    summary: "Led the mobile app for a nurse call system used by hundreds of nurses in working aged care facilities. The app receives residents' calls and uses real-time location (RTLS) to find nurses and route each call, integrated with the company's custom ESP32 IoT devices and its on-premise server infrastructure.",
+    summary: "I led the mobile app for a nurse call system used by hundreds of nurses in working aged care facilities. The app receives residents' calls and uses real-time location (RTLS) to find nurses and route each call, integrated with the company's custom ESP32 IoT devices and its on-premise server infrastructure.",
   },
 ];
 
